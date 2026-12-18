@@ -1,0 +1,15 @@
+Ruwan's photos live in this folder. File names matter: the site finds each photo by name.
+Any of .jpg / .jpeg / .png / .webp / .avif works. Keep names lowercase, with no spaces.
+
+IN USE NOW
+  ruwan-hero        Main hero portrait (tall), also in the gallery
+  ruwan-portrait    "Meet your teacher" portrait (square), also in the gallery and in Google results
+  ruwan-banner      Wide name banner: the gallery, and the preview when the link is shared on WhatsApp/Facebook
+  seminar-poster    Free seminar poster (square). Replace this file with each new poster.
+
+OPTIONAL (appear automatically when added)
+  ruwan-on-set      A still from a teledrama / film. Shown as an "On screen" inset in "Meet your teacher"
+  seminar           Seminar or workshop photo. Replaces the blue card in the Seminars section
+  gallery-1 … gallery-6   Extra gallery photos (on set, class in Malabe, Zoom, A Mind, behind the scenes, students)
+
+Tip: use photos at least 1200px wide. Captions are edited in src/lib/site.ts.
